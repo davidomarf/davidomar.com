@@ -6,7 +6,7 @@ theme = "hugo-journal"
 enableRobotsTXT = true
 
 [params]
-  description = "i'm a developer and artist. i maintain a blog about generative art. i write some ideas about software or life. lowercasing is deliberate"
+  description = "Frontend and UI engineer focused on web performance, developer experience, and internal tools. Most recently at Netflix; previously modernized web applications and build workflows at GBM."
   githubUsername = "davidomarf"
   twitterUsername = "davidomarf"
   tagline = """

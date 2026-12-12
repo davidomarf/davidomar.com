@@ -76,7 +76,7 @@ experience:
           of the original size (avg.)
       - Participated in candidate selection by conducting technical interviews,
         reviewing take-home assignments, and mentoring new interviewers.
-  - company: "[Jaque](https://jaque.me)"
+  - company: "[Umvel](https://umvel.com)"
     position: Front-end Developer
     period: Feb 2020 – Dec 2020
     location:
