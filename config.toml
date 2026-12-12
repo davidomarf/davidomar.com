@@ -27,7 +27,7 @@ enableRobotsTXT = true
   link = "https://pgp.mit.edu/pks/lookup?op=get&search=0x9E07A0FB801E18A9"
 [params.author]
   name = "David Omar"
-  lastname = "Flores Chávez"
+  lastname = ""
 
 [markup]
   [markup.goldmark]
